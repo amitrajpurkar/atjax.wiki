@@ -63,6 +63,7 @@ git log --pretty=format: --name-only | sort | uniq -c | sort -rg | head -10
 git log --since=3.weeks --pretty=format: --name-only | sort | uniq -c | sort -rg | head -10
 git log --first-parent release/1.1.1 --pretty=format:"%h%x2C%x22%an%x22%x2c%aI%x2c%x22%s%x22"
 
+// sadly gitinspector has not been working since its version of 2019; it used to give a very good overview
 gitinspector -HlmrTw --since=2021-03-23 --format=htmlembedded > output_report.html
 gitinspector --metrics --timeline --hard --since=2021-03-23 --format=htmlembedded > report.html
 
